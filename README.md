@@ -158,7 +158,7 @@ Everything is released under the Unlicense, the `LICENSE` file here goes in ever
 | game-sens | Buildless, vanilla, Pages from root | Vendor Chart.js instead of the cdnjs tag, add LICENSE, conventional commits from now on, add `.editorconfig` |
 | chess-sweeper | Buildless, ES modules, node only for data scripts | Add LICENSE and `.editorconfig`, brand tokens for the chrome |
 | qr-maker | Buildless, jsQR vendored with license | Drop the Actions deploy workflow and serve `main` root directly, add LICENSE, favicon set from brand |
-| Resume | Montserrat, minimal | Drop Vite: move `public/*` to the root, delete `docs/` and `package.json`, make the font paths relative, point Pages at root. Stays light only |
+| Resume | Buildless, Pages from root, Montserrat, minimal | Stays light only |
 | Nightfarers, Sorceries | Single file, Pages from root | Add README, CLAUDE.md, LICENSE, favicon and og-image, relative paths check. Split CSS and JS out once they grow |
 | ps-battery | The model for apps and READMEs | Nothing |
 | Scripts | POSIX, `--help`, Super-Linter | Rename `claude.md` to `CLAUDE.md`, rename branch `master` to `main` |
