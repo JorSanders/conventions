@@ -125,7 +125,7 @@ ps-battery is the model: `README.md` as described below, `CLAUDE.md` with the sh
 
 ## Git
 
-- Branch `main`.
+- Branch `main`. Commit and push straight to it, no branches or pull requests unless I ask for one.
 - Conventional commits: `type: imperative summary` in lowercase. Types: `feat`, `fix`, `docs`, `style`, `refactor`, `chore`, `ci`. One feature or one fix per commit, so the history reads as a changelog and release-please can build one.
 - Commit the generated output of dev scripts together with the change that caused it.
 
