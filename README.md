@@ -19,7 +19,21 @@ Three kinds of project live here:
 - **Dependencies are vendored.** A runtime library goes in `vendor/` as-is with its license file next to it, like `vendor/jsQR.js`. No npm runtime dependencies, no CDN script tags. Fonts go in `fonts/` with their license file.
 - **Relative paths.** Links, scripts, styles and images use `./` paths so the site works at a custom domain and under a `/repo/` path. Only canonical, Open Graph and sitemap URLs are absolute.
 - **ES modules.** JavaScript is loaded with `<script type="module" src="./src/main.js">`. Split by concern into small files under `src/`. A single `index.html` with inline style and script is fine while the page is small, split it once the inline CSS or JS passes about 200 lines.
-- **Run locally** with `python3 -m http.server 8000` from the repository root, ES modules do not load from `file://`.
+- **Run locally** with `npm run dev`, ES modules do not load from `file://`. Every site has a `package.json` with a `dev` script, usually `python3 -m http.server <port>`. Each project has its own port so they can all run at once. A new project takes the next number after the highest one below. The port is only for local, GitHub Pages serves everything on 443.
+
+### Ports
+
+| Project | Local port |
+| --- | --- |
+| brand | 6700 |
+| Resume | 6701 |
+| chess-sweeper | 6702 |
+| tape-measure-challenge | 6703 |
+| qr-maker | 6704 |
+| game-sens | 6705 |
+| Nightfarers | 6706 |
+| Sorceries | 6707 |
+| archeage-chronicles | 6708 |
 
 ### Layout
 
@@ -30,7 +44,8 @@ src/main.js           entry module, more modules next to it
 brand/                copied by brand/scripts/install.sh: tokens.css, base.css, theme.js, fonts/, logo/
 fonts/                other self hosted fonts with their license files, if any
 vendor/               runtime libraries as-is with their license files
-scripts/              dev only node scripts, if any, with package.json at the root
+scripts/              dev only node scripts, if any
+package.json          the dev script on the project port, plus any devDependencies
 favicon.svg           from brand/logo/icon.svg
 favicon.ico           32x32 from brand/logo/png/
 apple-touch-icon.png  180x180 from brand/logo/png/

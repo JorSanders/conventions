@@ -29,13 +29,13 @@ Live at **https://name.jor.dev/**
 
 ## Run locally
 
-<!-- Sites: the one command, the port, and any dev URL parameters. -->
+<!-- Sites: the one command, the port from the port list in the conventions README, and any dev URL parameters. -->
 
 ```sh
-python3 -m http.server 8000
+npm run dev
 ```
 
-Then open http://localhost:8000.
+Then open http://localhost:6700.
 
 ## Files
 
