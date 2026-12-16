@@ -12,6 +12,7 @@
 - Commit and push straight to `main`. No branches or pull requests, unless I ask for one.
 - The information in README.md must always be up to date and follow the shared README structure: title, why, features, project specific sections, how to get or run it, then "Any issues?" and "Buy me a coffee".
 - Write all text casually in first person, as me sharing something I made or found. Not a manual, not marketing copy. Be honest about what is untested or unknown.
+- Keep text concise. Use as few words as possible and cut anything that doesn't add something.
 - Never use em dashes. Rewrite the sentence, or use a comma, colon or parentheses instead.
 - Titles and headings are sentence case: one capital at the start, never all caps, never title case. No `text-transform: uppercase` anywhere.
 - Any images should be cleaned of their metadata before committing.

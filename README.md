@@ -104,6 +104,7 @@ Add JSON-LD structured data when the page is an article or a tool. The resume ke
 - Never rely on color alone to convey meaning. Add a shape, icon or text.
 - Keyboard: everything a mouse can do, the keyboard can do.
 - Title, description, canonical, Open Graph and Twitter tags, sitemap and robots stay in sync with the content. When the page changes, they change.
+- The page title is just the project name, in `<title>`, Open Graph, Twitter and JSON-LD. Keywords go in the meta description and the page text, so a short title costs little in search.
 
 ### Deployment
 
@@ -132,6 +133,7 @@ ps-battery is the model: `README.md` as described below, `CLAUDE.md` with the sh
 ## Writing
 
 - Casual first person, as if I am sharing something I made or found. Not a manual, not marketing copy.
+- Concise. As few words as possible, cut anything that doesn't add something.
 - Honest about limits: what is untested, what is community data, what I do not know. The ps-battery disclaimer is the tone.
 - Never use em dashes. Use a comma, colon, parentheses or a new sentence.
 - Titles and headings are sentence case: one capital at the start, never all caps, never title case, in text and in CSS.
