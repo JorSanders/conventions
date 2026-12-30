@@ -101,6 +101,7 @@ Add JSON-LD structured data when the page is an article or a tool. The resume ke
 
 - Semantic HTML, one `h1`, headings in order, landmarks (`main`, `nav`, `header`, `footer`).
 - Every form control has a label. Live regions for status text. Visible focus states on everything interactive, the brand focus ring does this.
+- Text in inputs, selects and textareas is at least 16px, otherwise mobile Safari zooms the page on focus. The brand `base.css` sets this, don't go below it.
 - WCAG AA contrast in light and dark mode. The brand tokens are checked, project colors must be too.
 - Never rely on color alone to convey meaning. Add a shape, icon or text.
 - Keyboard: everything a mouse can do, the keyboard can do.
